@@ -10,11 +10,13 @@ shows the help (a short version of this page)
 ## --console
 Starts the commandline-downloader. Must receive additional configuration via further arguments:
 
-| argument | Meaning | Required? |
-| -------- | ------- | --------- |
-| `-u` / `--url` | The url to download from | [x] |
-| `-p` / `--pattern` | The [pattern](Pattern) of chapter to download <br/> Defaults to *all chapters* | [] |
-| `-x` / `--proxy` | The proxy in format *protocol://url:port* <br/>Authentication is **not** supported! <br/>  Defaults to *no proxy* | [] |
+* `-u` / `--url`: (required) The url to download from
+	* [x] Required option
+* `-p` / `--pattern`: The [pattern](Pattern) of chapter to download
+	* Defaults to *all chapters*
+* `-x` / `--proxy`: The proxy in format *protocol://url:port*
+	* Authentication is **not** supported!
+	* Defaults to *no proxy*
 
 Other options (no download, just informational): 
 * `--hoster` list all hosters with name and their base-url
@@ -27,9 +29,9 @@ Other options (no download, just informational):
 
 
 ## --gui
-Show a gui that
+Show a gui to simplify downloading
 
-The current *gui* is a simple gui to manage the application. It is required to 
+The current *gui* is a simple gui to manage the application. It is required to enter the rith properties into the file *downloader.txt*.
 
 
 ## --server
