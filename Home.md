@@ -1,1 +1,1 @@
- # Welcome to the Manga wiki!
+# Welcome to the Manga wiki!

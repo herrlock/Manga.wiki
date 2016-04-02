@@ -1,18 +1,18 @@
- # Commands
- 
- ## --help / -h
- 
- ## --console
- 
- ## --dialog
- 
- ## --gui
- 
- ## --server
- 
- ## --viewpage
- 
- 
+# Commands
+
+## --help / -h
+
+## --console
+
+## --dialog
+
+## --gui
+
+## --server
+
+## --viewpage
+
+
 <!--
 usage: java -jar MangaLauncher.jar 
 --console | 
