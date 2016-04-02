@@ -1,26 +1,50 @@
-# Commands
+# Commandline-Options
+
+The commandline-options are parsed via [commons-cli](http://commons.apache.org/cli).
+If no options are given *--gui* is assumed.
 
 ## --help / -h
+shows the help (a short version of this page)
+
 
 ## --console
+Starts the commandline-downloader. Must receive additional configuration via further arguments:
+
+| argument | Meaning | Required? |
+| -------- | ------- | --------- |
+| `-u` / `--url` | The url to download from | [x] |
+| `-p` / `--pattern` | The [pattern](Pattern) of chapter to download <br/> Defaults to *all chapters* | [] |
+| `-x` / `--proxy` | The proxy in format *protocol://url:port* <br/>Authentication is **not** supported! <br/>  Defaults to *no proxy* | [] |
+
+Other options (no download, just informational): 
+* `--hoster` list all hosters with name and their base-url
+
 
 ## --dialog
+~~Starts a downloader that prompts for all parameters one after another~~
+
+**Currently _not_ implemented**
+
 
 ## --gui
+Show a gui that
+
+The current *gui* is a simple gui to manage the application. It is required to 
+
 
 ## --server
+Starts a http-webserver on port 1905 that can be accessed via [localhost:1905](http://localhost:1905)
+
+Subcommand: `--browser` automatically launches the default-browser after the server is started
+
 
 ## --viewpage
 
+Starts the creation of html-pages for comfortable consuming the manga-chapters
 
-<!--
-usage: java -jar MangaLauncher.jar 
---console | 
---dialog | 
---gui | 
--h | 
---server | 
---viewpage 
+The subcommand `--folder <folder>` can be passed with a folder as argument, then the pages are created in that folder. If no further argument is given an input-dialog promps for that folder (still using swing for that, sorry).
 
-[--browser]  [--folder <arg>]   [--hoster] [-i] [-l <level>] [-p <arg>]  [-u <arg>]  [-x <arg>]
--->
+
+## Other
+- `--log <level>` set the log-level, default is `INFO`. Allowed values are `OFF`, `FATAL`, `ERROR`, `WARN`, `INFO`, `DEBUG`, `TRACE`
+
