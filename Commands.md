@@ -31,7 +31,8 @@ Other options (no download, just informational):
 ## --gui
 Show a gui to simplify downloading
 
-The current *"gui"* is a simple gui to manage the application. It is required to enter the right properties into the file *downloader.txt*.
+The gui in 1.4 is a simple gui to manage the application. It is required to enter the right properties into the file *downloader.txt*.
+The gui in 1.5 will be better (hopefully)
 
 
 ## --server
