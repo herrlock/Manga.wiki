@@ -14,7 +14,7 @@ Starts the commandline-downloader. Must receive additional configuration via fur
 	* [x] Required option
 * `-p` / `--pattern`: The [pattern](Pattern) of chapter to download
 	* Defaults to *all chapters*
-* `-x` / `--proxy`: The proxy in format *protocol://url:port*
+* `-x` / `--proxy`: The proxy in format like *http://example.com:1337*
 	* Authentication is **not** supported!
 	* Defaults to *no proxy*
 
@@ -31,7 +31,7 @@ Other options (no download, just informational):
 ## --gui
 Show a gui to simplify downloading
 
-The current *"gui"* is a simple gui to manage the application. It is required to enter the rigth properties into the file *downloader.txt*.
+The current *"gui"* is a simple gui to manage the application. It is required to enter the right properties into the file *downloader.txt*.
 
 
 ## --server
