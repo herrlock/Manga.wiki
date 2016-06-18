@@ -15,7 +15,7 @@ Starts the commandline-downloader. Must receive additional configuration via fur
 * `-p` / `--pattern`: The [pattern](Pattern) of chapter to download
 	* Defaults to *all chapters*
 * `-x` / `--proxy`: The proxy in format like *http://example.com:1337*
-	* Authentication is **not** supported!
+	* Basic-Authentication is supported, you need to specify the user and password in the form *myuser:mypassword@example.com:1337*
 	* Defaults to *no proxy*
 
 Other options (no download, just informational): 
